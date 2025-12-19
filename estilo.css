@@ -1,0 +1,272 @@
+* {
+    color: white;
+}
+
+body {
+    background-color: rgb(46, 41, 41);
+}
+
+div.container {
+    display: flex;
+}
+
+div.titulo h1 {
+    margin-top: 40px;
+    margin-left: 40px;
+    padding: 20px 0px 20px 0px;
+    border: 1px solid;
+    border-radius: 20px;
+    background-color: orange;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 900;
+    font-size: 40px;
+    color: black;
+}
+
+nav.navegacao ul li {
+    list-style: none;
+}
+
+nav.navegacao ul li a {
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    font-weight: bolder;
+    font-weight: 800;
+    padding: 10px;
+    color: black;
+    border: 1px solid;
+    border-radius: 20px;
+    background-color: orange;
+}
+
+ul li {
+    display: inline-block;
+    padding: 60px;
+    margin-left: 100px;
+}
+div.container-perfil {
+    display: flex;
+    margin-top: 50px;
+    margin-left: 100px;
+    gap: 100px;
+}
+div.img-perfil img{
+    width: 400px;
+    height: 400px;
+    border-radius: 50%;
+}
+div.container-perfil{
+    display: inline-flex;
+}
+div.apresentacao{
+    border: 1px solid orange;
+    border-radius: 50px;
+    background-color: orange;
+}
+div.apresentacao h1{
+    font-size: 60px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 900;
+    color: black;
+}
+
+div.apresentacao p{
+    font-size: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bolder;
+    font-weight: 800;
+    color: black;
+}
+
+h3.habilidade-titulo{
+    border: 1px solid orange;
+    border-radius: 20px;
+    background-color: orange;
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 900;
+    padding: 20px;
+    width: 200px;
+}
+
+p.habilidade-descricao{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    font-weight: bolder;
+    font-weight: 800;
+    color: white;
+    width: 400px;
+}
+
+/* Seção de Projetos */
+.projetos-portfolio {
+    border-radius: 34px;
+    padding: 4rem 2rem;
+    background-color: orange;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.titulo-secao {
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bolder;
+    font-weight: 800;
+    font-size: 60px;
+    color: black;
+    margin-bottom: 0.5rem;
+}
+
+.subtitulo-secao {
+    text-align: center;
+    color: black;
+    font-size: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bolder;
+    font-weight: 800;
+    font-size: 30px;
+    margin-bottom: 3rem;
+}
+
+/* Grade de Projetos */
+.grade-projetos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+/* Card do Projeto */
+.card-projeto {
+    color: black;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+h3.projeto-titulo {
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bolder;
+    font-weight: 800;
+    font-size: 24px;
+}
+
+p.projeto-descricao {
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bolder;
+    font-weight: 800;
+    font-size: 16px;
+}
+
+
+section#formulario{
+    display: block;
+    margin: 2rem auto;
+    max-width: 600px;
+    padding: 2rem;
+    background-color: orange;
+    border-radius: 12px;
+}
+
+section#formulario h2 {
+    text-align: center;
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bolder;
+    font-weight: 800;
+    margin-bottom: 1rem;
+}
+
+section#formulario label {
+    display: block;
+    margin-top: 1rem;
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bolder;
+    font-weight: 800;
+}
+
+section#formulario input,
+section#formulario textarea {
+    width: 100%;
+    padding: 0.5rem;
+    margin-top: 0.5rem;
+    border-radius: 20px;
+    border-color: white;
+}
+
+section#formulario button {
+    width: 100%;
+    padding: 0.75rem;
+    margin-top: 1rem;
+    background-color: black;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 800;
+    border: none;
+    border-radius: 20px;
+}
+h2.disponibilidade-titulo{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 900;
+    font-size: 30px;
+    color: white;
+}
+table{
+    margin: 0 auto;
+    border-collapse: collapse;
+    width: 80%;
+}
+table th{
+    border: 1px solid white;
+    padding: 0.5rem;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bolder;
+    font-weight: 800;
+    font-size: 20px;
+    color: white;
+    width: auto;
+}
+table tr td{
+    border: 1px solid white;
+    padding: 0.5rem;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bolder;
+    font-weight: 800;
+    font-size: 20px;
+    color: white;
+    width: auto;
+}
+
+footer#rodape{
+    margin-top: 100%;
+    text-align: center;
+    margin-top: 2rem;
+    border: 1px solid orange;
+    border-radius: 50px;
+    background-color: orange;
+    padding: 1rem;
+}
+
+div.contatos h2{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 900;
+    font-size: 30px;
+    color: black;
+}
+div.contatos ul li{
+    list-style: none;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bolder;
+    font-weight: 800;
+    font-size: 20px;
+    color: black;
+}
